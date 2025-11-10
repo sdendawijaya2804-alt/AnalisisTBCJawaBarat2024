@@ -1,0 +1,11 @@
+streamlit
+pandas
+plotly
+geopandas
+folium
+streamlit-folium
+streamlit-option-menu
+matplotlib
+seaborn
+st-aggrid
+branca
